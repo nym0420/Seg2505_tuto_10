@@ -13,6 +13,10 @@ jobs:
             - gradle-v1-
 
       - run:
+          name: Make gradlew executable
+          command: chmod +x ./gradlew
+
+      - run:
           name: Build Android App
           command: ./gradlew assembleDebug
 
