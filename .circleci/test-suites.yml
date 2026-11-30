@@ -1,7 +1,0 @@
-version: 1
-suites:
-  - name: android-unit-tests
-    discover: find app/src/test -name "*Test.java"
-    run: ./gradlew testDebugUnitTest --tests $(echo "$TESTS" | sed 's|app/src/test/java/||g; s|/|.|g; s|\.java||g' | paste -sd, -)
-    outputs:
-      junit: app/build/test-results/testDebugUnitTest/
